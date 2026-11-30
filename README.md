@@ -1,12 +1,11 @@
 # Absence of nonzero embedded eigenvalues for the linearized two-dimensional Euler equation around the symmetric dipole
 
-In *Dynamics of the linearized two-dimensional Euler equation around the
-symmetric dipole*, Theorem 1.2 proves inviscid damping and vorticity depletion
-under the assumption that the linearized operator has no nonzero embedded
-eigenvalues. This repository proves that spectral assumption in Lean. It does
-not formalize the damping or depletion estimates.
-
-<!-- Link the companion paper to https://arxiv.org/abs/ARXIV_ID once it is live. -->
+In [Dynamics of the linearized two-dimensional Euler equation around
+the symmetric dipole](https://arxiv.org/abs/2611.35351), Theorem 1.2
+proves inviscid damping and vorticity depletion under the assumption
+that the linearized operator has no nonzero embedded eigenvalues. This
+repository proves that spectral assumption in Lean. It does not
+formalize the damping or depletion estimates.
 
 ## Background
 
